@@ -21,7 +21,8 @@ public class GeneralConfig {
     @Config.DefaultStringList({})
     public static String[] mobList;
 
-    @Config.Comment({ "true: only the mobs in mobList lose their AI", "false: every mob except those in mobList loses its AI" })
+    @Config.Comment({ "true: only the mobs in mobList lose their AI",
+        "false: every mob except those in mobList loses its AI" })
     @Config.DefaultBoolean(false)
     public static boolean mobListIsWhitelist;
 

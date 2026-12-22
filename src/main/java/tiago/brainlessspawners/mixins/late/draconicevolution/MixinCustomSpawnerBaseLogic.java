@@ -54,7 +54,8 @@ public abstract class MixinCustomSpawnerBaseLogic implements IBrainlessSpawner {
 
     @Inject(method = "readFromNBT", at = @At("TAIL"))
     private void brainless$read(NBTTagCompound tag, CallbackInfo ci) {
-        brainless$upgrade = tag.hasKey(BRAINLESS$TAG) ? ItemStack.loadItemStackFromNBT(tag.getCompoundTag(BRAINLESS$TAG))
+        brainless$upgrade = tag.hasKey(BRAINLESS$TAG)
+            ? ItemStack.loadItemStackFromNBT(tag.getCompoundTag(BRAINLESS$TAG))
             : null;
     }
 }

@@ -7,8 +7,8 @@ import org.jetbrains.annotations.Nullable;
 /**
  * Implement this on a spawner's tile entity to make it accept the no-AI upgrade.
  * <p>
- * The implementation has to save the upgrade with the tile entity, call {@link BrainlessAPI#onSpawnerSpawn} right before
- * it spawns a mob, and call {@link BrainlessAPI#dropUpgrade} when its block is broken.
+ * The implementation has to save the upgrade with the tile entity, call {@link BrainlessAPI#onSpawnerSpawn} right
+ * before it spawns a mob, and call {@link BrainlessAPI#dropUpgrade} when its block is broken.
  */
 public interface IBrainlessSpawner {
 
