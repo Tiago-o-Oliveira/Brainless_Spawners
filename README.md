@@ -1,11 +1,11 @@
 # Brainless Spawners
 
 An upgrade that makes mod spawners create mobs without AI, for Minecraft 1.7.10. Mob farms keep working and the server
-stops paying for mobs that think.
+stops paying for mobs that think, hopefully achieving a better TPS performance.
 
 ## Features
 
-- Right-click a supported spawner with an Eye of Ender, and the mobs it spawns from then on have no AI.
+- Right-click a supported spawner with an Eye of Ender (by default, can be changed on config), and the mobs it spawns from then on have no AI.
 - Mobs without AI don't walk, pick targets or attack. Gravity, knockback, water and despawning still affect them, so
 farm designs that push or drop mobs keep working.
 - The upgrade drops when the spawner is broken.
@@ -17,8 +17,7 @@ farm designs that push or drop mobs keep working.
 
 - [Draconic Evolution](https://github.com/GTNewHorizons/Draconic-Evolution): Stabilized Mob Spawner
 
-Each integration only loads if its mod is installed, and has its own config toggle. The vanilla spawner and boss
-spawners are not supported on purpose.
+For now it is mainly focused on DE stabilized mob spawners, since they already have augmentation capabilities.
 
 ## Configuration
 
@@ -46,11 +45,7 @@ breaks.
 
 - [Draconic Evolution](https://github.com/GTNewHorizons/Draconic-Evolution) (Stabilized Mob Spawner support)
 
-## Credits
-
-### Project Lead
-- Tiago-o-Oliveira
 
 ### AI Disclosure
-The code is written with the help of Claude, an AI by Anthropic, and is reviewed and tested by the project lead. The mod
+The code is written with the help of Claude, an AI by Anthropic, and is reviewed and tested by a human. The mod
 contains no AI-generated art.
