@@ -1,6 +1,6 @@
 # Brainless Spawners
 
-An upgrade that makes mod spawners create mobs without AI, for Minecraft 1.7.10. Mob farms keep working and the server
+An upgrade that makes mod spawners create mobs without AI (similar to Apotheosis in newer versions), for Minecraft 1.7.10. Mob farms keep working and the server
 stops paying for mobs that think, hopefully achieving a better TPS performance.
 
 ## Features
