@@ -1,0 +1,7 @@
+brainlessspawners.upgrade.applied=This spawner's mobs will no longer have AI
+brainlessspawners.hud.active=No AI: §3Active
+brainlessspawners.hud.inactive=No AI: §3Use %s
+
+brainlessspawners.config.general=General
+brainlessspawners.config.behavior=Behavior
+brainlessspawners.config.integrations=Integrations
