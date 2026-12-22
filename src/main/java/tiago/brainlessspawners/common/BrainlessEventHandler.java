@@ -3,7 +3,6 @@ package tiago.brainlessspawners.common;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
-import net.minecraft.util.ChatComponentTranslation;
 import net.minecraftforge.event.entity.living.EnderTeleportEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 
@@ -38,7 +37,6 @@ public class BrainlessEventHandler {
         if (!player.capabilities.isCreativeMode) {
             player.inventory.decrStackSize(player.inventory.currentItem, 1);
         }
-        player.addChatMessage(new ChatComponentTranslation("brainlessspawners.upgrade.applied"));
         event.setCanceled(true);
     }
 
